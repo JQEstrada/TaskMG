@@ -1,5 +1,5 @@
 # Task Mg - Task Manager
-#### Video Demo:  <URL HERE>
+#### Video Demo:  <https://youtu.be/OWIuuYeyzI8>
 #### Description:
 Task Mg is a CLI application that allows users to keep track of their work or personal projects, with task lists. The projects and tasks can evolve to different states until completion, and tasks can be detailed with free form text notes.
 
